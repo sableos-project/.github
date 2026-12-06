@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sableos-project/.github/main/profile/sableos-project-banner.svg" alt="ORG banner" width="100%">
+</p>
+
 > **CURRENT DEVICE PORTFOLIO — 2026-11-03 (supersedes all older Titan status below):**
 > SableOS development of **GSIs and custom ROMs for Unihertz Titan 2 and Titan 2 Elite is closed until further notice**. **Active device-development priorities: Zinwa Q25 and Zinwa Q27.** Historical Titan source, research, flash and recovery evidence is retained, but no new Titan/Elite image build, device bring-up, IMS/VoLTE implementation, flash campaign, or release is authorized under the retired roadmap. Pixel 7 / Panther remains a frozen reference; Q25/Q27 are priorities, not implicitly qualified releases. [Current canonical decision](https://github.com/sableos-project/platform_sable/blob/main/docs/DEVICE_PORTFOLIO_STATUS_2026-11-03.md).
 >
